@@ -1,0 +1,160 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #000000, #1c1c1c);
+  color: white;
+}
+
+header {
+  background-color: #111;
+  padding: 1rem 2rem;
+}
+.navbar {
+  position: fixed;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1a1a1a;
+  padding: 20px 50px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-left {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white;
+}
+
+.nav-right {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-right li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.nav-right li a:hover,
+.nav-right li a.active {
+  color: #f06292;
+}
+
+.main-content {
+  padding: 2rem;
+}
+
+h1 {
+  color: #ff69b4;
+}
+
+.highlight {
+  color: #f06292;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background: #f06292;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.img-gallery {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.img-gallery img {
+  width: 30%;
+  border-radius: 10px;
+}
+
+.skill {
+  margin-bottom: 1rem;
+}
+
+.skill span {
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+.skill-bar {
+  background-color: #444;
+  border-radius: 20px;
+  height: 10px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  background-color: #f06292;
+  border-radius: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #111;
+}
+
+footer a {
+  color: #f06292;
+  text-decoration: none;
+}
+.achievement-entry {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.achievement-text {
+  flex: 1;
+}
+
+.achievement-img img {
+  max-width: 200px;
+  border-radius: 8px;
+}
+.contact-container {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 20px;
+}
+
+.contact-container h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.contact-container p {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.contact-container a {
+  color: #ff2b94;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-container a:hover {
+  text-decoration: underline;
+}
